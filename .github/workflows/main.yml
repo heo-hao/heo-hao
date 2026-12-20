@@ -8,7 +8,8 @@ on:
 jobs:
   github-metrics:
     runs-on: ubuntu-latest
-    environment: 
+    timeout-minutes: 15
+    environment:
       name: production
     permissions:
       contents: write
@@ -26,7 +27,7 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
 
           # Options
-          user: Shelden-Hao
+          user: heo-hao
           template: classic
           base: header, activity, community, repositories, metadata
           config_timezone: Asia/Shanghai
