@@ -20,24 +20,13 @@
   <a href="https://www.xiaohongshu.com/explore/6b2d1606000000000e0026b5"><img src="https://img.shields.io/badge/%E5%B0%8F%E7%BA%A2%E4%B9%A6-FF2442?style=flat-square" alt="小红书" /></a>
 </p>
 
-<!-- 访问量与关注数据：统一使用最新用户名 heo-hao -->
+<!-- 访问量沿用原用户名 Shelden-Hao 保留历史计数（2,422 起继续累加）；关注数据使用最新用户名 heo-hao -->
 <p>
-  <img src="https://komarev.com/ghpvc/?username=heo-hao&label=Profile%20Views&color=0e75b6&style=flat-square" alt="访问量统计" />
+  <img src="https://komarev.com/ghpvc/?username=Shelden-Hao&label=Profile%20Views&color=0e75b6&style=flat-square" alt="访问量统计" />
   <a href="https://github.com/heo-hao?tab=followers"><img src="https://img.shields.io/github/followers/heo-hao?label=Followers&style=flat-square" alt="Followers" /></a>
 </p>
 
 </div>
-
-```bash
-$ whoami
-Heo Hao (秀秀同学) — AI 全栈开发工程师，专注大模型应用与全栈工程落地。
-
-$ cat focus.txt
-Multi-Agent / RAG / Text2SQL / TypeScript / Vue / React / Python
-
-$ ls ~/hobbies
-coding  tv-series  cooking  good-food
-```
 
 ## 🧑‍💻 About Me
 
@@ -77,30 +66,120 @@ coding  tv-series  cooking  good-food
 
 ## 💻 技术栈
 
-<!-- 仅保留 GitHub 公开仓库中实际使用过的编程语言、框架与工程工具 -->
-
 <div align="center">
 
+**Languages · 编程语言**
+
+![Java](https://img.shields.io/badge/Java-007396?logo=openjdk&logoColor=white&style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat-square)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat-square)
-![Java](https://img.shields.io/badge/Java-007396?logo=openjdk&logoColor=white&style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=flat-square)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white&style=flat-square)
 
+**Java Backend · 单体架构与工程化**
+
+![Spring](https://img.shields.io/badge/Spring-6DB33F?logo=spring&logoColor=white&style=flat-square)
+![Spring MVC](https://img.shields.io/badge/Spring%20MVC-6DB33F?logo=spring&logoColor=white&style=flat-square)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=white&style=flat-square)
+![MyBatis](https://img.shields.io/badge/MyBatis-EB2C8A?style=flat-square)
+![MyBatis--Plus](https://img.shields.io/badge/MyBatis--Plus-2B6CB0?style=flat-square)
+![Maven](https://img.shields.io/badge/Maven-C71A36?logo=apachemaven&logoColor=white&style=flat-square)
+![Tomcat](https://img.shields.io/badge/Tomcat-F8DC75?logo=apachetomcat&logoColor=black&style=flat-square)
+![Hibernate / JPA](https://img.shields.io/badge/Hibernate%20%2F%20JPA-59666C?logo=hibernate&logoColor=white&style=flat-square)
+![Servlet](https://img.shields.io/badge/Servlet-4B5563?style=flat-square)
+![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?logo=junit5&logoColor=white&style=flat-square)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?logo=swagger&logoColor=black&style=flat-square)
+![RESTful API](https://img.shields.io/badge/RESTful%20API-02569C?style=flat-square)
+
+**Microservices · 微服务与分布式中间件**
+
+![Spring Cloud](https://img.shields.io/badge/Spring%20Cloud-6DB33F?logo=spring&logoColor=white&style=flat-square)
+![Spring Cloud Alibaba](https://img.shields.io/badge/Spring%20Cloud%20Alibaba-FF6A00?style=flat-square)
+![Nacos](https://img.shields.io/badge/Nacos-1890FF?style=flat-square)
+![OpenFeign](https://img.shields.io/badge/OpenFeign-3B82F6?style=flat-square)
+![Gateway](https://img.shields.io/badge/Spring%20Cloud%20Gateway-4FC08D?style=flat-square)
+![Sentinel](https://img.shields.io/badge/Sentinel-E11D48?style=flat-square)
+![Seata](https://img.shields.io/badge/Seata-2563EB?style=flat-square)
+![Dubbo](https://img.shields.io/badge/Dubbo-2B6CB0?style=flat-square)
+![ZooKeeper](https://img.shields.io/badge/ZooKeeper-4B5563?style=flat-square)
+![Consul](https://img.shields.io/badge/Consul-F24C53?logo=consul&logoColor=white&style=flat-square)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?logo=rabbitmq&logoColor=white&style=flat-square)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?logo=apachekafka&logoColor=white&style=flat-square)
+![RocketMQ](https://img.shields.io/badge/RocketMQ-FF6A00?style=flat-square)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?logo=elasticsearch&logoColor=white&style=flat-square)
+
+**Frontend & Full-Stack · 前端与全栈开发**
+
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=white&style=flat-square)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB&style=flat-square)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white&style=flat-square)
+![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=flat-square)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white&style=flat-square)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white&style=flat-square)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white&style=flat-square)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=white&style=flat-square)
+![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white&style=flat-square)
+![Pinia](https://img.shields.io/badge/Pinia-F7D13B?logo=pinia&logoColor=black&style=flat-square)
+![Redux](https://img.shields.io/badge/Redux-764ABC?logo=redux&logoColor=white&style=flat-square)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=white&style=flat-square)
+![Element Plus](https://img.shields.io/badge/Element%20Plus-409EFF?logo=element&logoColor=white&style=flat-square)
+![Ant Design](https://img.shields.io/badge/Ant%20Design-0170FE?logo=antdesign&logoColor=white&style=flat-square)
+![ECharts](https://img.shields.io/badge/ECharts-AA344D?logo=apacheecharts&logoColor=white&style=flat-square)
+![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?logo=webpack&logoColor=black&style=flat-square)
+![pnpm](https://img.shields.io/badge/pnpm-F69220?logo=pnpm&logoColor=white&style=flat-square)
+![ESLint](https://img.shields.io/badge/ESLint-4B32C3?logo=eslint&logoColor=white&style=flat-square)
+
+**AI Agent & LLM · 大模型与智能体工程**
+
+![LLM](https://img.shields.io/badge/LLM-7C3AED?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white&style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-0EA5E9?style=flat-square)
+![Multi--Agent](https://img.shields.io/badge/Multi--Agent-8B5CF6?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square)
+![Function Calling](https://img.shields.io/badge/Function%20Calling-6366F1?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-10A37F?style=flat-square)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black&style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white&style=flat-square)
+![vLLM](https://img.shields.io/badge/vLLM-10B981?style=flat-square)
+![Milvus](https://img.shields.io/badge/Milvus-00A1EA?logo=milvus&logoColor=white&style=flat-square)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?logo=qdrant&logoColor=white&style=flat-square)
+
+**Deep Learning · 深度学习与算法**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white&style=flat-square)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white&style=flat-square)
+![Transformers](https://img.shields.io/badge/Transformers-FFB000?style=flat-square)
+![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white&style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white&style=flat-square)
+![Scikit--learn](https://img.shields.io/badge/Scikit--learn-F7931E?logo=scikitlearn&logoColor=white&style=flat-square)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white&style=flat-square)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?logo=nvidia&logoColor=white&style=flat-square)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white&style=flat-square)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+
+**Database · 数据库与缓存**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white&style=flat-square)
+![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white&style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat-square)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white&style=flat-square)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white&style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=flat-square)
+
+**DevOps · 运维与工程化部署**
+
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=flat-square)
+![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white&style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat-square)
+![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?logo=docker&logoColor=white&style=flat-square)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white&style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white&style=flat-square)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white&style=flat-square)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-3B82F6?style=flat-square)
 
 </div>
 
