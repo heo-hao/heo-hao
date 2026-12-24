@@ -48,9 +48,9 @@
 
 <img align="right" width="88" src="https://raw.githubusercontent.com/Shelden-Hao/images/main/images202508211053777.jpg" />
 
-<p>&emsp;&emsp;嗨，你好呀，我是秀秀同学✨。热爱编程、看剧、旅行。</p>
+<p>&emsp;&emsp;嗨，你好呀，我是秀秀同学✨。热爱编程、看剧、美食、烹饪。</p>
 <p>&emsp;&emsp;热爱计算机科学和 IT 互联网事业，正在努力成为一名优秀的软件开发工程师，希望用编程做一些有趣的事~ </p>
-<p>&emsp;&emsp;热爱生活，拥抱世界！Not Just a Coder！🌱</p>
+<p>&emsp;&emsp;热爱生活，拥抱 AI，拥抱世界！Not Just a Coder！🌱</p>
 
 </td></tr>
 
@@ -58,43 +58,43 @@
 ## 🏢 Work Experience
 
 
-- [某不愿透露名字的公司]() &emsp; 📌 2026-06 —— 至今
+- 某大厂 &emsp; 📌 2026-06 —— 至今
 
   - 工作岗位：AI 全栈开发工程师
-  - 工作内容；某不愿透露内容的工作内容。
+  - 工作内容：不便透露。
 
 
-<img align="right" width="87" src="https://raw.githubusercontent.com/Shelden-Hao/images/main/images202601132007704.png" />
+<img align="right" width="87" src="https://raw.githubusercontent.com/heo-hao/images/main/baidu3.png" />
 
-- [北京世纪好未来教育科技有限公司](https://www.100tal.com/zh-cn) &emsp; 📌 2026-01 —— 2026-05
+- 百度 &emsp; 📌 2026-01 —— 2026-05
+
+  - 工作岗位：AI 产品研发实习生
+  - 工作内容：参与百度健康真人问诊与医生 Copilot 的研发与迭代
+
+<img align="right" width="88" src="https://raw.githubusercontent.com/heo-hao/images/main/kuaishou-logo.jpg" />
+
+- 快手 &emsp; 📌 2025-10 —— 2026-02
 
   - 工作岗位：AI 全栈开发实习生
-  - 工作内容；参与内部 AI 创作平台 Web 端和 BFF 的研发与迭代
-
-<img align="right" width="88" src="https://uploadfiles.nowcoder.com/files/20241028/595327915_1730085923541/nowcoder_1730085921819.jpeg" />
-
-- 北京星河觉醒智能科技有限公司 &emsp; 📌 2025-12 —— 2026-01
-
-  - 工作岗位：前端/移动端开发实习生
-  - 工作内容：参与 [TipsyChat](https://tipsy.chat/) 角色扮演与互动内容平台 Web、Web App、安卓、iOS 多端的开发工作
+  - 工作内容：参与营销钱包与天平系统的开发与迭代
 
 
 
-<img align="right" width="88" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsrYM8UkEnPP0vvZ2PHl4M5cyOYq_Vf6VASw&s" />
+<img align="right" width="88" src="https://raw.githubusercontent.com/heo-hao/images/2c55188d352c292e4cdd6377d50520000464187b/haoweilai.png" />
 
-- [北京长亭科技有限公司](https://www.chaitin.cn/) &emsp; 📌 2025-09 —— 2025-12
+- 好未来 &emsp; 📌 2025-07 —— 2025-09
 
-  - 工作岗位：Web 前端开发实习生
-  - 工作内容：参与 [主动威胁欺骗防御系统(谛听)](https://www.chaitin.cn/dsensor) 的开发与维护工作
+  - 工作岗位：AI 全栈开发实习生
+  - 工作内容：参与内部 AI 创作平台 Web 端和 BFF 的研发与迭代
 
 
 
-<img align="right" width="88" src="https://raw.githubusercontent.com/Shelden-Hao/images/main/images202508211054680.png" />
+<img align="right" width="88" src="https://raw.githubusercontent.com/heo-hao/images/main/tencent-logo.jpg" />
 
-- [北京华顺信安科技有限公司](https://huashunxinan.net/) &emsp; 📌 2025-02 —— 2025-07
+- 腾讯 &emsp; 📌 2025-02 —— 2025-06
 
-  - 工作岗位：Web 前端开发实习生
-  - 工作内容：参与 [网络资产攻击面管理平台(FOBrain)](https://huashunxinan.net/product-fobrain) 的开发与维护工作
+  - 工作岗位：大模型应用开发实习生
+  - 工作内容：参与混元大模型应用导览与使用 Agent 的开发与维护
 
 ## 🛠️ 开源贡献
 
@@ -106,12 +106,10 @@
 
 | 项目 | 简介 | 技术栈 |
 | :--- | :--- | :--- |
-| [**deep_search**](https://github.com/Shelden-Hao/deep_search) | 面向企业场景的多智能体深度搜索平台：主 Agent 调度三个专家子 Agent 协同取数，产出 Markdown / PDF 深度研究报告，并实时推送任务进度、工具调用与子 Agent 执行过程 | Python · Multi-Agent · SSE |
 | [**text2sql**](https://github.com/Shelden-Hao/text2sql) | 面向数据仓库的自然语言问答系统：关键词抽取 → 多路召回 → LLM 生成 SQL → 数据库校验 → 执行，覆盖表、字段、指标与取值的语义定位 | Python · LLM · SSE |
 | [**multi-modal-rag**](https://github.com/Shelden-Hao/multi-modal-rag) | 电商 / 商品知识库场景的多模态 RAG：以「商品」为核心知识单元，先锁定商品再在范围内精准检索，避免多商品场景下的检索漂移 | Python · LangGraph · 向量检索 |
 | [**intelligent-customer-service**](https://github.com/Shelden-Hao/intelligent-customer-service) | LLM 驱动的任务型对话框架：模型把自然语言翻译为结构化命令，Flow 流程引擎控制对话走向，Action 体系执行业务逻辑 | Python · LLM · 对话引擎 |
-| [**leet-code**](https://github.com/Shelden-Hao/leet-code) | 前端手撕代码与算法题库：手写题、力扣经典题、数据结构与算法、校招笔试题 | TypeScript · 算法 |
-| [**study-hub**](https://github.com/Shelden-Hao/study-hub) | 自习室预约微信小程序：自习室浏览、座位状态、预约与取消、反馈与学习统计 | 微信小程序 · TypeScript |
+| [**leet-code**](https://github.com/Shelden-Hao/leet-code) | 前端手撕代码与算法题库：手写题、力扣经典题、数据结构与算法、校招笔试题 | TypeScript · Java · 算法 |
 
 ## 📊 GitHub 数据统计
 
