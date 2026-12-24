@@ -5,7 +5,7 @@
 </a>
 
 <p><strong>秀秀同学 · AI 全栈工程师 · 技术博主「秀秀不只会前端」</strong></p>
-<p><code>LLM Application</code> · <code>AI Agent</code> · <code>RAG</code> · <code>Full-Stack Engineering</code></p>
+<p><code>LLM</code> · <code>AI Agent</code> · <code>Full-Stack Engineering</code></p>
 
 <!-- 自媒体矩阵 -->
 <p>
@@ -13,8 +13,6 @@
   <a href="https://www.cnblogs.com/haoxiugong"><img src="https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2%E5%9B%AD-2B6CB0?style=flat-square" alt="博客园" /></a>
   <a href="https://blog.csdn.net/XiugongHao"><img src="https://img.shields.io/badge/CSDN-FC5531?style=flat-square" alt="CSDN" /></a>
   <a href="https://juejin.cn/user/1410009035452887"><img src="https://img.shields.io/badge/%E6%8E%98%E9%87%91-1E80FF?style=flat-square" alt="掘金" /></a>
-</p>
-<p>
   <a href="https://zhuanlan.zhihu.com/p/2119531549188158191"><img src="https://img.shields.io/badge/%E7%9F%A5%E4%B9%8E-0084FF?style=flat-square" alt="知乎" /></a>
   <a href="https://blog.51cto.com/u_16562093"><img src="https://img.shields.io/badge/51CTO-C31D1D?style=flat-square" alt="51CTO" /></a>
   <a href="https://www.xiaohongshu.com/explore/6b2d1606000000000e0026b5"><img src="https://img.shields.io/badge/%E5%B0%8F%E7%BA%A2%E4%B9%A6-FF2442?style=flat-square" alt="小红书" /></a>
@@ -30,9 +28,9 @@
 
 ## 🧑‍💻 About Me
 
-- 🔭 现就职于某大厂，担任 **AI 全栈开发工程师**，关注 Agent、RAG 与 LLM 工程化实践
-- 🛠️ 前端主力 **TypeScript · Vue 3 · React**，同时深入 **Python · Node.js · Java** 与 AI 后端开发
-- ✍️ 全平台技术创作者「**秀秀不只会前端**」，持续输出源码级深度技术文章与求职经验
+- 🔭 现就职于某大厂，担任 **AI 全栈开发工程师**，关注 Agent 与 LLM 工程化实践
+- 🛠️ 前端主力 **TypeScript · Vue · React**，同时深入 **Python · Node.js · Java** 与 AI 应用全栈开发
+- ✍️ 全平台技术创作者「**秀秀不只会前端**」，持续输出技术深度技术文章与前沿知识探索
 - 🌱 校招斩获 50+ offer，六段大厂/名企研发经历；热爱编程，也热爱看剧、美食与烹饪
 
 ## 💼 工作经历
@@ -61,7 +59,6 @@
 | [**deep_search**](https://github.com/heo-hao/deep_search) | 面向企业场景的多智能体深度搜索平台：主智能体调度专家子智能体，实时推送执行过程并生成研究报告 | Python · Multi-Agent · RAG |
 | [**multi-modal-rag**](https://github.com/Heo-Hao-s-team/multi-modal-rag) | 电商 / 商品知识库多模态 RAG：以「商品」为核心知识单元精准检索，避免多商品场景检索漂移 | Python · LangGraph · 向量检索 |
 | [**intelligent-customer-service**](https://github.com/Heo-Hao-s-team/intelligent-customer-service) | LLM 驱动的任务型对话框架：模型输出结构化命令，Flow 引擎控制流程，Action 执行业务逻辑 | Python · LLM · 对话引擎 |
-| [**ai-low-code**](https://github.com/heo-hao/ai-low-code) | AI 低代码平台 FlowAI Studio：覆盖前端搭建、服务端生成与容器化部署 | TypeScript · Node.js · Docker |
 | [**leet-code**](https://github.com/heo-hao/leet-code) | 前端手撕代码与高频算法题库：手写题、力扣经典题、数据结构与真实面经笔试题 | TypeScript · Java · 算法 |
 
 ## 💻 技术栈
